@@ -1,0 +1,14 @@
+
+Python is a popular programming language used for web development, automation, artificial intelligence, and data science.
+
+FastAPI is a modern Python web framework used to build REST APIs. It supports asynchronous programming, automatic API documentation, request validation, and dependency injection.
+
+Retrieval Augmented Generation (RAG) is an architecture that combines information retrieval with Large Language Models. It retrieves relevant information from a knowledge source and provides that information as context to an LLM.
+
+Embeddings are numerical vector representations of text. They capture semantic meaning and allow applications to find related information even when the exact keywords are different.
+
+ChromaDB is a vector database used to store embeddings and perform similarity searches. It helps RAG applications retrieve relevant document chunks based on semantic similarity.
+
+Chunking is the process of splitting large documents into smaller text sections. These chunks are converted into embeddings and stored in a vector database.
+
+Large Language Models (LLMs) generate human-readable responses using the context provided to them. In a RAG application, the LLM uses retrieved document chunks to answer user questions.

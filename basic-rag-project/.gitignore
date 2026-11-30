@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# React / Node
+node_modules/
+dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# RAG storage
+storage/chroma_db/
+storage/documents/
+
+# OS
+.DS_Store
+Thumbs.db
+
+#virtual environment
+venv
+venv*
